@@ -235,7 +235,8 @@ caption states this. The names still legible in Figure 4's other panels are thos
 Changed to plain text throughout the summary headings (Section III, pages 9 to 19); the links
 remain in Table III (pages 8 and 9), and ESI Table S3 prints the full URL behind each of its icons.
 Papers named in Post-hackathon Outcomes are now numbered references rather than links (Section VI,
-second paragraph, page 22).
+second paragraph, page 22), and the website links in Section II and in the Table II, Figure 3 and
+Figure 4 captions are printed as URLs.
 
 > 13a. Project 40 has been migrated from the github listed on its project page to the repo listed in
 > the Zenodo metadata file.
