@@ -1,5 +1,7 @@
 import csv
+import glob
 import os
+import re
 
 
 def clean_url(url):
@@ -28,6 +30,35 @@ csv_path = os.path.join(root_dir, "AC-bo-hackathon-2024.csv")
 table_content = ""
 unique_projects = set()
 
+
+def project_page_repos():
+    """Map project number -> GitHub URL from each project page's front matter.
+
+    The project pages are maintained by hand and were corrected during the
+    revision (Referee 4, minor 13a/b); the spreadsheet is a registration-time
+    snapshot.  Where a page names a repository, it wins.  Example: the
+    spreadsheet row for project 15 pointed at project 13's repository.
+    """
+    repos = {}
+    for path in glob.glob(os.path.join(root_dir, "_projects", "project-*.md")):
+        match = re.search(r"project-(\d+)", os.path.basename(path))
+        if not match:
+            continue
+        with open(path, encoding="utf-8") as handle:
+            text = handle.read()
+        parts = text.split("---")
+        front = parts[1] if text.startswith("---") and len(parts) > 2 else ""
+        field = re.search(r"^github:\s*(\S+)\s*$", front, re.MULTILINE)
+        if field:
+            value = field.group(1).strip().strip("\"'")
+            if value and not value.startswith("http"):
+                value = "https://github.com/" + value
+            repos[str(int(match.group(1)))] = value
+    return repos
+
+
+page_repos = project_page_repos()
+
 def project_sort_key(row):
     """Sort by numeric project number so the table is always ordered 1..N."""
     try:
@@ -53,7 +84,7 @@ try:
             unique_projects.add(project_name)
             project_num = row["Project num"]
             project_name_escaped = project_name.replace("&", "\\&")
-            github_repo = clean_url(row["Github Repo"])
+            github_repo = page_repos.get(str(project_num).strip()) or clean_url(row["Github Repo"])
             social_media = clean_url(row["Link to Social Media Post"])
             video_link = clean_url(row["Link to Video (if recorded)"])
 
