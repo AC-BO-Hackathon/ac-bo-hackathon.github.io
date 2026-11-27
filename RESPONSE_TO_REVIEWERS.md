@@ -21,7 +21,7 @@ Thank you!
 > project scoping, judging, mentoring, and post-event archiving? What did not work well? What would
 > the organizers change in a future event?
 
-Added as Lessons Learned, Organizational lessons (Section V.A, page 19)
+Added as Lessons Learned, Organizational lessons (Section V.A, pages 19 and 20).
 
 > Second, the authors should synthesize the scientific lessons from the project outcomes. [...] I
 > encourage the authors to add a section summarizing the observed pros and cons of BO across the
@@ -31,7 +31,7 @@ Added as Lessons Learned, Organizational lessons (Section V.A, page 19)
 > selection, acquisition-function optimization, computational overhead, and reproducibility of
 > benchmark comparisons.
 
-Added as Lessons Learned, Scientific lessons (Section V.B, pages 19 and 20) covering both identified strengths and limitations.
+Added as Lessons Learned, Scientific lessons (Section V.B, page 20), covering both identified strengths and limitations.
 
 > Third, the authors should add a forward-looking section on future opportunities for Bayesian
 > optimization in materials discovery. [...] Possible topics include BO for autonomous laboratories,
@@ -39,7 +39,7 @@ Added as Lessons Learned, Scientific lessons (Section V.B, pages 19 and 20) cove
 > preference-based BO, multi-objective materials design, robust BO under noisy experimental data,
 > benchmark development, and domain-specific BO tools for synthesis and processing optimization.
 
-Added as Future Opportunities (Section VII, page 20); its two paragraphs cover each direction
+Added as Future Opportunities (Section VII, page 21); its two paragraphs cover each direction
 listed.
 
 > I also recommend that the authors provide a more systematic evaluation of the 45 project outputs.
@@ -49,7 +49,7 @@ listed.
 > would strengthen the resource value of the paper.
 
 Added as Cross-Project Synthesis (Section IV, pages 18 and 19): the classification in Table IV
-(page 18), discussed in the section's second paragraph; per-project license status in Table V (page
+(page 19), discussed in the section's second paragraph; per-project license status in Table V (page
 19), discussed in the fourth paragraph; per-project category assignments in the ESI.
 
 > Overall, I find the manuscript valuable as a community-resource and open-science contribution. [...]
@@ -57,7 +57,7 @@ Added as Cross-Project Synthesis (Section IV, pages 18 and 19): the classificati
 > lessons from the BO applications, limitations revealed by the project outcomes, and future
 > opportunities for Bayesian optimization in chemistry and materials.
 
-Addressed by the new sections (Sections IV to VII, pages 18 to 20): Cross-Project Synthesis,
+Addressed by the new sections (Sections IV to VII, pages 18 to 21): Cross-Project Synthesis,
 Lessons Learned, Post-hackathon Outcomes, and Future Opportunities.
 
 ---
@@ -76,19 +76,19 @@ Thank you!
 > beyond summary listings of the project titles and the description of the individual projects. For
 > example, were there commonalities/differences in the way different teams approach their problems?
 
-Added as Cross-Project Synthesis (Section IV, page 18). Commonalities and differences in how teams
-approached their problems are towards the end.
+Added as Cross-Project Synthesis (Section IV, pages 18 and 19). Commonalities and differences in how
+teams approached their problems are in its last paragraph (page 19).
 
 > Does the level of prior expertise impact the outcomes?
 
-We did not explore this; however, the mix of participant backgrounds is noted in the fifth paragraph of Cross-Project Synthesis
-(Section IV, page 18).
+We did not explore this; however, the mix of participant backgrounds is noted in the last paragraph of Cross-Project Synthesis
+(Section IV, page 19).
 
 > Are there follow up studies to see whether participants are applying BO methods in their own
 > research? What was the ultimate gain from the hackaton? increased awareness? increased
 > understanding of the methods? more interactions across many groups?
 
-This was very interesting for us. We looked at this and found a number of examples. These are now described in Post-hackathon Outcomes (Section VI, page 20).
+This was very interesting for us. We looked at this and found a number of examples. These are now described in Post-hackathon Outcomes (Section VI, pages 20 and 21).
 
 > While I would not expect the authors to address all the items presented above, it would be very
 > useful to have a reflective component to the paper and at least some discussion on lessons learned.
@@ -109,9 +109,9 @@ Thank you!
 > project attempted to do / did, this reviewer finds the listing of projects to end a bit abruptly.
 > It would be nice if some takeaways from the hackathon are produced at the end:
 
-The manuscript no longer ends with the project listing: Cross-Project Synthesis (Section IV, page
-18), Lessons Learned (Section V, pages 19 and 20), Post-hackathon Outcomes (Section VI, page 20),
-and Future Opportunities (Section VII, page 20) follow it.
+The manuscript no longer ends with the project listing: Cross-Project Synthesis (Section IV, pages
+18 and 19), Lessons Learned (Section V, pages 19 and 20), Post-hackathon Outcomes (Section VI, pages
+20 and 21), and Future Opportunities (Section VII, page 21) follow it.
 
 > 1. are there agreed upon frameworks that work better for specific tasks (i.e. with noisy data or
 > less noisy data)?
@@ -123,13 +123,13 @@ Scientific lessons (Section V.B, page 20).
 > imply that it will!).
 
 Addressed in the last paragraph of Lessons Learned, Scientific lessons (Section V.B, page 20) and
-in the second paragraph of Future Opportunities (Section VII, page 20), which cites graphical and
+in the second paragraph of Future Opportunities (Section VII, page 21), which cites graphical and
 web-based BO interfaces.
 
 > 3. Where is it useful to use Bayesian Optimization vs. where did end users find little utility?
 
 Project-anchored examples are in the first two paragraphs of Lessons Learned, Scientific lessons
-(Section V.B, pages 19 and 20); without a participant survey we do not generalize beyond them, but we also added a note stating that we would like to do a survey for similar events in the future.
+(Section V.B, page 20); without a participant survey we do not generalize beyond them, but we also added a note stating that we would like to do a survey for similar events in the future.
 
 > However, this reviewer also commends the fantastic effort in making everyone's data and code
 > publicly available.
@@ -161,7 +161,7 @@ projects now appear in the text (pages 8 to 18) and in Table III (pages 7 and 8)
 > 1a. For example, a reader would likely want to know more about the first- and second-place winners
 > (projects 23 and 34).
 
-Projects 23 and 34 now have full summaries in Projects' Key Findings (pages 13 and 15), each
+Projects 23 and 34 now have full summaries in Projects' Key Findings (pages 13 and 16), each
 noting its award.
 
 > 2. Many of the code repositories do not provide adequate module requirement. (Projects 2–8, 10–16,
@@ -170,13 +170,16 @@ noting its award.
 > metadata may not apply.
 
 Noted. The aggregate finding is reported in the fourth paragraph of Cross-Project Synthesis
-(Section IV, page 18).
+(Section IV, page 19).
 
 > 3. There are some projects for which the dataset used is not clear. (Projects 6, 19–21, 29, 30, 31,
 > 36, 37, 40, 42, & 45; project 15 provides the dataset, but it is buried within the code
 > repository.)
 
-In future work section, we mentioned some plans for future events where clearer dataset documentation and accessibility would be emphasized to ensure reproducibility and transparency.
+Each flagged summary now names its data source with a citation, or states that the data came from a
+simulator, synthetic test functions or the team's own measurements, or that none were used (Section
+III, pages 9 to 18). A data-provenance paragraph summarizes the patterns (Section IV, fifth
+paragraph, page 19).
 
 > 4. Can the rubric used for evaluating projects be included in the supplemental materials?
 
@@ -188,8 +191,9 @@ and Setup (Section II, page 3).
 > level of detail. Furthermore, the claim that this approach provides a structured and objective
 > assessment of the submissions is not supported by any evidence or reference to prior works.
 
-Addressed: see the rewritten opening paragraph of Projects' Key Findings (Section III, page 8). The
-objective-assessment claim has been withdrawn.
+Addressed in the opening paragraph of Projects' Key Findings (Section III, page 8), which now gives
+the model, its temperature and the generation date; the raw and edited summaries are archived (Data
+availability, page 21). The objective-assessment claim has been withdrawn.
 
 ### Tables and figures
 
@@ -225,7 +229,8 @@ in Figure 5 (both on page 6); each caption states this.
 > are redundant with the links already provided in Table 1.
 
 Changed to plain text throughout the summary headings (Section III, pages 8 to 18); the links
-remain in Table III (pages 7 and 8).
+remain in Table III (pages 7 and 8). Papers named in Post-hackathon Outcomes are now numbered
+references rather than links (Section VI, page 20).
 
 > 13a. Project 40 has been migrated from the github listed on its project page to the repo listed in
 > the Zenodo metadata file.
@@ -240,9 +245,10 @@ Fixed on the project pages and in Table III (pages 7 and 8).
 > "ff", etc.).
 
 Fixed: the compiled PDF now embeds glyph-to-Unicode mappings, so these names extract and copy
-correctly (Acknowledgements, page 21; the Project 3 heading, page 8).
+correctly (Acknowledgements, page 21; the Project 3 heading, page 8). The separate author
+contributions statement was regenerated and checked the same way.
 
 ### Data reviewer checklist
 
-Noted; the scripts archived with the manuscript source cover the table generation, summaries,
-license tabulation, and figure preparation.
+Noted. The scripts behind Tables III and V, the project summaries and the figure preparation, and
+the raw AI-drafted summaries, are in the repository listed under Data availability (page 21).
