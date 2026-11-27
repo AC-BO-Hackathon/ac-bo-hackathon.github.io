@@ -8,6 +8,24 @@ def clean_url(url):
     return url.strip() if isinstance(url, str) else ""
 
 
+def tidy_link(url):
+    """Drop tracking parameters from social and video links.
+
+    LinkedIn share links carry the sharing member's token (rcm=) and utm_*
+    tags, and X/Twitter links carry s=/t= share tags; none are needed to open
+    the post.  For YouTube only the video id (v=) is kept.
+    """
+    from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+    parts = urlsplit(url)
+    host = parts.netloc.lower()
+    if any(h in host for h in ("linkedin.com", "twitter.com", "x.com")):
+        return urlunsplit((parts.scheme, parts.netloc, parts.path, "", ""))
+    if "youtube.com" in host:
+        keep = [(k, v) for k, v in parse_qsl(parts.query) if k in ("v", "t")]
+        return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(keep), ""))
+    return url
+
+
 def get_social_icon(url):
     if "linkedin.com" in url:
         return "\\faLinkedin"
@@ -83,10 +101,10 @@ try:
 
             unique_projects.add(project_name)
             project_num = row["Project num"]
-            project_name_escaped = project_name.replace("&", "\\&")
+            project_name_escaped = project_name.replace("&", "\\&").replace("Mutagenisis", "Mutagenesis")
             github_repo = page_repos.get(str(project_num).strip()) or clean_url(row["Github Repo"])
-            social_media = clean_url(row["Link to Social Media Post"])
-            video_link = clean_url(row["Link to Video (if recorded)"])
+            social_media = tidy_link(clean_url(row["Link to Social Media Post"]))
+            video_link = tidy_link(clean_url(row["Link to Video (if recorded)"]))
 
             links = []
             if github_repo:
