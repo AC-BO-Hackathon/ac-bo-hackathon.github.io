@@ -7,9 +7,12 @@
 %
 % Compile with: pdflatex latex/esi_classification.tex
 \documentclass[11pt]{article}
-\usepackage[margin=2.5cm]{geometry}
+\usepackage[margin=2.2cm]{geometry}
 \usepackage{booktabs}
 \usepackage{array}
+\usepackage{longtable}
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-\do\_}
 \pagestyle{empty}
 
 \begin{document}
@@ -40,5 +43,34 @@ Mature software & 3 & 4, 11, 35 \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\clearpage
+\section*{ESI Table S2: Repository status per project}
+
+For the repository each project links from Table III of the main text, checked on
+27 November 2026 through the GitHub API: the license, whether the repository has
+a README, the standard dependency files at its root (for example requirements.txt,
+environment.yml or pyproject.toml), and the month of the last push. The license
+counts in Table V of the main text are tallied from this table; the CC0-1.0
+dedication of project 43 is not recognized by the GitHub API, which reports it as
+unclassified. Projects 30 and 31 share one repository. The script that produced
+the table (\path{scripts/repo_status.py}) and its raw output are in the hackathon
+repository.
+
+{\footnotesize
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.8cm} >{\raggedright\arraybackslash}p{5.8cm} >{\raggedright\arraybackslash}p{1.7cm} >{\raggedright\arraybackslash}p{1.5cm} >{\raggedright\arraybackslash}p{3.6cm} >{\raggedright\arraybackslash}p{1.3cm}}
+\toprule
+\textbf{Proj.} & \textbf{Repository} & \textbf{License} & \textbf{README} & \textbf{Dependency files} & \textbf{Last push} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Proj.} & \textbf{Repository} & \textbf{License} & \textbf{README} & \textbf{Dependency files} & \textbf{Last push} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\input{esi_repo_status_table}
+\end{longtable}
+}
 
 \end{document}

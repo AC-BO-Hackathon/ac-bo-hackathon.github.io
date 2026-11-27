@@ -1,0 +1,491 @@
+{
+ "checked": "2026-11-27",
+ "projects": [
+  {
+   "project": 1,
+   "repo": "A-Ijishakin/Multi-Objective-BO",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "requirements.txt"
+   ],
+   "pushed_at": "2024-09-11T09:30:22Z",
+   "archived": false
+  },
+  {
+   "project": 2,
+   "repo": "jean72human/LRBMFO",
+   "status": "public",
+   "license": "Apache-2.0",
+   "readme": true,
+   "dependency_files": [],
+   "pushed_at": "2024-03-28T15:42:07Z",
+   "archived": false
+  },
+  {
+   "project": 3,
+   "repo": "AndrewFalkowski/TakeYourTime",
+   "status": "public",
+   "license": "none",
+   "readme": true,
+   "dependency_files": [],
+   "pushed_at": "2024-05-02T23:19:39Z",
+   "archived": false
+  },
+  {
+   "project": 4,
+   "repo": "AC-BO-Hackathon/project-simplegpt-bo",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "pyproject.toml",
+    "requirements.txt",
+    "setup.cfg"
+   ],
+   "pushed_at": "2024-04-03T01:11:07Z",
+   "archived": false
+  },
+  {
+   "project": 5,
+   "repo": "AC-BO-Hackathon/general-project-KLM",
+   "status": "public",
+   "license": "none",
+   "readme": true,
+   "dependency_files": [
+    "pyproject.toml",
+    "requirements.txt",
+    "setup.cfg"
+   ],
+   "pushed_at": "2024-03-29T04:40:28Z",
+   "archived": false
+  },
+  {
+   "project": 6,
+   "repo": "AC-BO-Hackathon/project-pitt",
+   "status": "public",
+   "license": "none",
+   "readme": true,
+   "dependency_files": [
+    "requirements.txt"
+   ],
+   "pushed_at": "2024-03-29T03:37:25Z",
+   "archived": false
+  },
+  {
+   "project": 7,
+   "repo": "AC-BO-Hackathon/project-surface-science-syndicate",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "pyproject.toml",
+    "requirements.txt",
+    "setup.cfg"
+   ],
+   "pushed_at": "2024-09-29T19:52:42Z",
+   "archived": false
+  },
+  {
+   "project": 8,
+   "repo": "frankwanger/ACBO-Feat",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [],
+   "pushed_at": "2024-04-12T09:19:47Z",
+   "archived": false
+  },
+  {
+   "project": 9,
+   "repo": "AC-BO-Hackathon/real-world-pme-no-hikari",
+   "status": "inaccessible",
+   "error": "gh: Not Found (HTTP 404)"
+  },
+  {
+   "project": 10,
+   "repo": "AC-BO-Hackathon/project-zeolite-synthesis-bayesian-optimisation",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "requirements.txt"
+   ],
+   "pushed_at": "2024-03-29T03:37:27Z",
+   "archived": false
+  },
+  {
+   "project": 11,
+   "repo": "danieleongari/blends",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "pyproject.toml",
+    "requirements.txt"
+   ],
+   "pushed_at": "2024-04-18T12:01:22Z",
+   "archived": false
+  },
+  {
+   "project": 12,
+   "repo": "jakobzeitler/sustainable-concrete",
+   "status": "public",
+   "license": "Apache-2.0",
+   "readme": false,
+   "dependency_files": [],
+   "pushed_at": "2024-09-10T15:04:10Z",
+   "archived": false
+  },
+  {
+   "project": 13,
+   "repo": "jakobzeitler/interpretable-BO",
+   "status": "public",
+   "license": "none",
+   "readme": true,
+   "dependency_files": [],
+   "pushed_at": "2024-03-28T18:47:09Z",
+   "archived": false
+  },
+  {
+   "project": 14,
+   "repo": "mehradans92/BO-PU",
+   "status": "public",
+   "license": "none",
+   "readme": true,
+   "dependency_files": [],
+   "pushed_at": "2024-03-28T01:05:29Z",
+   "archived": false
+  },
+  {
+   "project": 15,
+   "repo": "janweinreich/best_batchers",
+   "status": "public",
+   "license": "none",
+   "readme": true,
+   "dependency_files": [
+    "requirements.txt"
+   ],
+   "pushed_at": "2024-05-17T14:56:20Z",
+   "archived": false
+  },
+  {
+   "project": 16,
+   "repo": "AC-BO-Hackathon/BOPE-GPT",
+   "status": "public",
+   "license": "GPL-3.0",
+   "readme": true,
+   "dependency_files": [],
+   "pushed_at": "2024-12-08T17:56:18Z",
+   "archived": false
+  },
+  {
+   "project": 17,
+   "repo": "AC-BO-Hackathon/project_acquisition_functions",
+   "status": "public",
+   "license": "Apache-2.0",
+   "readme": true,
+   "dependency_files": [
+    "requirements.txt"
+   ],
+   "pushed_at": "2024-03-29T14:51:22Z",
+   "archived": false
+  },
+  {
+   "project": 18,
+   "repo": "AC-BO-Hackathon/project-mobo-qm9",
+   "status": "public",
+   "license": "none",
+   "readme": true,
+   "dependency_files": [
+    "environment.yml",
+    "pyproject.toml",
+    "requirements.txt",
+    "setup.cfg"
+   ],
+   "pushed_at": "2024-03-29T03:37:27Z",
+   "archived": false
+  },
+  {
+   "project": 19,
+   "repo": null,
+   "status": "no repository"
+  },
+  {
+   "project": 20,
+   "repo": "AC-BO-Hackathon/project-optimystics",
+   "status": "public",
+   "license": "none",
+   "readme": true,
+   "dependency_files": [
+    "pyproject.toml",
+    "requirements.txt",
+    "setup.cfg"
+   ],
+   "pushed_at": "2024-03-29T03:37:27Z",
+   "archived": false
+  },
+  {
+   "project": 21,
+   "repo": "AC-BO-Hackathon/project-The_OSU_ChemEs",
+   "status": "inaccessible",
+   "error": "gh: Not Found (HTTP 404)"
+  },
+  {
+   "project": 22,
+   "repo": "shijiale0609/BO-EMD-Materials",
+   "status": "inaccessible",
+   "error": "gh: Not Found (HTTP 404)"
+  },
+  {
+   "project": 23,
+   "repo": "AC-BO-Hackathon/project-noisy-nerds",
+   "status": "public",
+   "license": "none",
+   "readme": true,
+   "dependency_files": [
+    "pyproject.toml",
+    "requirements.txt",
+    "setup.cfg"
+   ],
+   "pushed_at": "2024-04-12T20:58:17Z",
+   "archived": false
+  },
+  {
+   "project": 24,
+   "repo": "AndySAnker/ScattBO",
+   "status": "public",
+   "license": "Apache-2.0",
+   "readme": true,
+   "dependency_files": [
+    "pyproject.toml",
+    "requirements.txt",
+    "setup.cfg"
+   ],
+   "pushed_at": "2024-11-26T17:13:12Z",
+   "archived": false
+  },
+  {
+   "project": 25,
+   "repo": "alxfgh/BO-De-Novo-Drug-Design-Docking",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "environment.yml",
+    "pyproject.toml"
+   ],
+   "pushed_at": "2024-03-29T02:39:05Z",
+   "archived": false
+  },
+  {
+   "project": 26,
+   "repo": "AC-BO-Hackathon/project-26-multiple-context-bo",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "pyproject.toml",
+    "requirements.txt",
+    "setup.cfg"
+   ],
+   "pushed_at": "2024-07-04T13:32:30Z",
+   "archived": false
+  },
+  {
+   "project": 27,
+   "repo": "eltonpan/bayes-warmup",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "requirements.txt"
+   ],
+   "pushed_at": "2024-04-06T21:21:34Z",
+   "archived": false
+  },
+  {
+   "project": 28,
+   "repo": "AC-BO-Hackathon/Chihuahuas",
+   "status": "public",
+   "license": "none",
+   "readme": true,
+   "dependency_files": [
+    "pyproject.toml",
+    "requirements.txt",
+    "setup.cfg"
+   ],
+   "pushed_at": "2024-04-02T19:44:41Z",
+   "archived": false
+  },
+  {
+   "project": 29,
+   "repo": null,
+   "status": "no repository"
+  },
+  {
+   "project": 30,
+   "repo": "csmova/AC_BO_Hackathon2024",
+   "status": "public",
+   "license": "MIT",
+   "readme": false,
+   "dependency_files": [],
+   "pushed_at": "2024-03-28T15:29:37Z",
+   "archived": false
+  },
+  {
+   "project": 31,
+   "repo": "csmova/AC_BO_Hackathon2024",
+   "status": "public",
+   "license": "MIT",
+   "readme": false,
+   "dependency_files": [],
+   "pushed_at": "2024-03-28T15:29:37Z",
+   "archived": false
+  },
+  {
+   "project": 32,
+   "repo": "AC-BO-Hackathon/project-AiChemMcGill",
+   "status": "public",
+   "license": "none",
+   "readme": true,
+   "dependency_files": [
+    "requirements.txt"
+   ],
+   "pushed_at": "2025-01-20T21:58:01Z",
+   "archived": false
+  },
+  {
+   "project": 33,
+   "repo": "stair-lab/bo4ag",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [],
+   "pushed_at": "2024-05-07T22:03:30Z",
+   "archived": false
+  },
+  {
+   "project": 34,
+   "repo": "sartaajkhan/BOMS-ProBs",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "requirements.txt"
+   ],
+   "pushed_at": "2025-06-30T22:57:36Z",
+   "archived": false
+  },
+  {
+   "project": 35,
+   "repo": "leojklarner/gauche",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "pyproject.toml",
+    "setup.py"
+   ],
+   "pushed_at": "2024-10-11T18:14:52Z",
+   "archived": false
+  },
+  {
+   "project": 36,
+   "repo": "sangttruong/nonmyopia",
+   "status": "inaccessible",
+   "error": "gh: Not Found (HTTP 404)"
+  },
+  {
+   "project": 37,
+   "repo": "TSAndrews/EmbeddedKnowledgeBO",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "requirements.txt"
+   ],
+   "pushed_at": "2026-08-20T01:05:23Z",
+   "archived": true
+  },
+  {
+   "project": 38,
+   "repo": "spgarcica/symbolic_test",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [],
+   "pushed_at": "2024-03-29T13:49:55Z",
+   "archived": false
+  },
+  {
+   "project": 39,
+   "repo": "AC-BO-Hackathon/project-localGPs_for_COF",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "pyproject.toml",
+    "requirements.txt",
+    "setup.cfg"
+   ],
+   "pushed_at": "2024-04-02T13:30:28Z",
+   "archived": false
+  },
+  {
+   "project": 40,
+   "repo": "bznan/Multi_agents_BO",
+   "status": "public",
+   "license": "none",
+   "readme": true,
+   "dependency_files": [],
+   "pushed_at": "2024-03-29T13:59:18Z",
+   "archived": false
+  },
+  {
+   "project": 41,
+   "repo": "schwallergroup/rambo-I",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [
+    "pyproject.toml",
+    "setup.cfg"
+   ],
+   "pushed_at": "2024-03-29T13:15:30Z",
+   "archived": false
+  },
+  {
+   "project": 42,
+   "repo": null,
+   "status": "no repository"
+  },
+  {
+   "project": 43,
+   "repo": "materials-data-facility/awesome-bayesian-optimization",
+   "status": "public",
+   "license": "NOASSERTION",
+   "readme": true,
+   "dependency_files": [],
+   "pushed_at": "2024-04-02T19:17:20Z",
+   "archived": false
+  },
+  {
+   "project": 44,
+   "repo": "gkwt/rank-bo",
+   "status": "public",
+   "license": "MIT",
+   "readme": true,
+   "dependency_files": [],
+   "pushed_at": "2024-05-22T02:55:21Z",
+   "archived": false
+  },
+  {
+   "project": 45,
+   "repo": "felix-s-k/general-optimizers",
+   "status": "inaccessible",
+   "error": "gh: Not Found (HTTP 404)"
+  }
+ ]
+}
