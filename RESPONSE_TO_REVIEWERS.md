@@ -269,5 +269,6 @@ the raw AI-drafted summaries, are in the repository listed under Data availabili
   and Table III's link for project 15 now points to its own repository.
 - Project 43 also had no video, so Section III now counts seven such projects, and each of their
   summaries says so.
+- Participants came from five continents, not four: Fig. 2 includes Algeria, Ghana and Australia.
 - Data availability follows Conflicts of interest and lists the material behind each analysis
   (page 21).
