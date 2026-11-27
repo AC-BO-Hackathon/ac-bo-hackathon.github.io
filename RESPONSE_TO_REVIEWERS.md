@@ -253,3 +253,16 @@ The separate author contributions statement was regenerated and checked the same
 
 Noted. The scripts behind Tables III and V, the project summaries and the figure preparation, and
 the raw AI-drafted summaries, are in the repository listed under Data availability (page 22).
+
+---
+
+## Other changes
+
+- At their request, Jiale Shi and Dandan Tang are no longer authors.
+- The Acknowledgements declare the generative AI tools used, with model names (page 23).
+- References were checked against Crossref: wrong DOIs and author lists corrected, missing DOIs
+  added, duplicate entries merged, and preprints since published cited in their published form.
+- Table V was rechecked in November 2026, and Table III's link for project 15 now points to its
+  own repository.
+- Data availability follows Conflicts of interest and lists the material behind each analysis
+  (page 22).
