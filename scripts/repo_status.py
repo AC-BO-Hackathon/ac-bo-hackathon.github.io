@@ -45,15 +45,22 @@ def project_repos():
         m = re.match(r"(\d+) & .*? & (.*)\\\\$", line.strip())
         if m:
             g = re.search(r"\\href\{https://github\.com/([\w.-]+/[\w.-]+?)(?:\.git)?/?\}\{\\faGithub\}", m.group(2))
-            repos[int(m.group(1))] = g.group(1) if g else None
+            if g:
+                repos[int(m.group(1))] = g.group(1)
+            elif "repository no longer available" in m.group(2):
+                repos[int(m.group(1))] = ""  # Table III says so instead of linking it
+            else:
+                repos[int(m.group(1))] = None
     return repos
 
 
 def collect():
     rows = []
     for n, slug in sorted(project_repos().items()):
-        rec = {"project": n, "repo": slug}
-        if not slug:
+        rec = {"project": n, "repo": slug or None}
+        if slug == "":
+            rec["status"] = "no longer available"
+        elif not slug:
             rec["status"] = "no repository"
         else:
             meta, err = gh(f"repos/{slug}")
@@ -94,6 +101,8 @@ def table(data):
             )
         elif r["status"] == "inaccessible":
             lines.append(f"{r['project']} & \\path{{{r['repo']}}} & \\multicolumn{{4}}{{l}}{{private or removed when checked}} \\\\")
+        elif r["status"] == "no longer available":
+            lines.append(f"{r['project']} & repository no longer available & \\multicolumn{{4}}{{l}}{{private or removed when checked}} \\\\")
         else:
             lines.append(f"{r['project']} & no repository (proposal stage) & \\multicolumn{{4}}{{l}}{{}} \\\\")
     TEX_OUT.write_text("\n".join(lines) + "\n")
@@ -104,7 +113,7 @@ if __name__ == "__main__":
     table(data)
     pub = [r for r in data["projects"] if r["status"] == "public"]
     print(f"checked {data['checked']}: {len(pub)} public, "
-          f"{sum(r['status'] == 'inaccessible' for r in data['projects'])} inaccessible, "
+          f"{sum(r['status'] in ('inaccessible', 'no longer available') for r in data['projects'])} inaccessible, "
           f"{sum(r['status'] == 'no repository' for r in data['projects'])} without a repository; "
           f"README {sum(r['readme'] for r in pub)}, dependency file {sum(bool(r['dependency_files']) for r in pub)}, "
           f"pushed since 2025 {sum(r['pushed_at'] >= '2025-01-01' for r in pub)}")

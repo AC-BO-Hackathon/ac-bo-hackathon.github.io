@@ -20,7 +20,10 @@ for line in out.splitlines():
         continue
     labels = {"faGithub": "GitHub", "faVideo": "Video", "faLinkedin": "LinkedIn", "faTwitter": "X/Twitter"}
     links = re.findall(r"\\href\{([^}]*)\}\{\\(fa\w+)\}", m.group(2))
-    cell = " \\newline ".join(f"{labels.get(icon, icon)}: \\url{{{url}}}" for url, icon in links) or "none"
+    cells = [f"{labels.get(icon, icon)}: \\url{{{url}}}" for url, icon in links]
+    if "repository no longer available" in m.group(2):
+        cells.insert(0, "GitHub: repository no longer available")
+    cell = " \\newline ".join(cells) or "none"
     rows.append(f"{m.group(1)} & {cell} \\\\")
 (ROOT / "latex" / "esi_links_table.tex").write_text("\n".join(rows) + "\n", encoding="utf-8")
 print(f"{len(rows)} projects")

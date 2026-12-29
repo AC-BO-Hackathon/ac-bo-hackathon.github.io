@@ -77,6 +77,13 @@ def project_page_repos():
 
 page_repos = project_page_repos()
 
+# Projects whose repository is no longer available.  Table III says so in
+# place of the GitHub link, and ESI Tables S2 and S3 (scripts/repo_status.py,
+# scripts/esi_links_table.py) pick this text up from the table.  Project 22's
+# repository was private or removed when checked in November 2026.
+REPOSITORY_NO_LONGER_AVAILABLE = {"22"}
+NO_LONGER_AVAILABLE_TEXT = "repository no longer available"
+
 def project_sort_key(row):
     """Sort by numeric project number so the table is always ordered 1..N."""
     try:
@@ -107,7 +114,9 @@ try:
             video_link = tidy_link(clean_url(row["Link to Video (if recorded)"]))
 
             links = []
-            if github_repo:
+            if str(project_num).strip() in REPOSITORY_NO_LONGER_AVAILABLE:
+                links.append(NO_LONGER_AVAILABLE_TEXT)
+            elif github_repo:
                 links.append(f"\\href{{{github_repo}}}{{\\faGithub}}")
             if social_media:
                 links.append(
