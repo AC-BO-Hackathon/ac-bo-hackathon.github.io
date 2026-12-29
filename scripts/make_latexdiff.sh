@@ -132,6 +132,35 @@ PY
 flatten "$OLD_TREE" "$BUILD/old-main.tex" 1
 flatten "$REPO_ROOT" "$BUILD/new-main.tex" 0
 
+# Where Table III now says "repository no longer available" (project 22), the
+# baseline's GitHub icon is kept but unlinked, so the struck-out icon in the
+# marked-up PDF does not carry the old URL (it named a former author's account).
+python3 - "$BUILD/old-main.tex" "$BUILD/new-main.tex" <<'PY'
+import re
+import sys
+from pathlib import Path
+
+old_path = Path(sys.argv[1])
+old, new = old_path.read_text(encoding="utf-8"), Path(sys.argv[2]).read_text(encoding="utf-8")
+gone = set(re.findall(r"^(\d+) & .*repository no longer available.*$", new, re.MULTILINE))
+GH = re.compile(r"\\href\{https://github\.com/[^{}]*\}\{\\faGithub\}")
+count = 0
+
+
+def unlink(m):
+    global count
+    if m.group(1) not in gone:
+        return m.group(0)
+    row, n = GH.subn(r"\\faGithub", m.group(0))
+    count += n
+    return row
+
+
+old = re.sub(r"^(\d+) & .*$", unlink, old, flags=re.MULTILINE)
+old_path.write_text(old, encoding="utf-8")
+print(f"baseline: {count} GitHub link(s) unlinked for projects {sorted(gone, key=int)}")
+PY
+
 echo "==> running latexdiff"
 latexdiff --encoding=utf8 --append-safecmd="gls,Gls,cref,Cref,zenodolink,orcidlink" \
     "$BUILD/old-main.tex" "$BUILD/new-main.tex" > "$BUILD/main-diff.tex"
