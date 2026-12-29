@@ -264,7 +264,6 @@ the raw AI-drafted summaries, are in the repository listed under Data availabili
 
 ## Other changes
 
-- At their request, Jiale Shi and Dandan Tang are no longer authors.
 - The Acknowledgements declare the generative AI tools used, with model names and dates (page 22).
 - References were checked against Crossref: wrong DOIs and author lists corrected, missing DOIs
   added, duplicate entries merged, and preprints since published cited in their published form.
