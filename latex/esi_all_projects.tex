@@ -1,0 +1,546 @@
+\section{AC-BO Hackathon 2024 --- All Projects}
+
+\textbf{Accelerate Chemistry Bayesian Optimization (AC-BO) Hackathon 2024}
+
+This deposit contains a summary of all 45 projects from the AC-BO Hackathon 2024,
+along with ZIP archives of the GitHub repositories for projects where code was
+publicly available at the time of archiving.
+
+Hackathon project pages (descriptions, videos, slides):
+\url{https://ac-bo-hackathon.github.io/projects/}
+
+Associated paper (ChemRxiv): \url{https://doi.org/10.26434/chemrxiv-2025-dzh5z}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{File listing}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.7500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+File
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Project
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+ac-bo-hackathon-2024-all-projects.md & This summary document \\
+project-01.zip & Project 1: Multi-objective Benchmarking of Dragonfly against BoTorch \\
+project-02.zip & Project 2: Long-run Behaviour of Multi-fidelity Bayesian Optimisation \\
+project-03.zip & Project 3: Take Your Time - Improving Optimization Performance Through Greater Investment in ACQF Optimizer Runtime \\
+project-04.zip & Project 4: SimpleGPT-BO, Simplified GPT-Powered Bayesian Optimization \\
+project-05.zip & Project 5: Comparing Bayesian Optimization Methods Across Multiple Hyperparameters Against Simulated ``Human'' Decision-making \\
+project-06.zip & Project 6: Multi-Objective Bayesian Optimization for Transparent Electromagnetic Interference Shielding with Thin-Film Structures \\
+project-07.zip & Project 7: BayBE One More Time - Exploring Corrosion Inhibitors for Materials Design \\
+project-08.zip & Project 8: BO for Drug Discovery - What is the role of molecular representation? \\
+\emph{(no zip)} & Project 9: Optimizing The CO2 Uptake of Metal-Organic Frameworks Using Thompson Sampling --- code not publicly available \\
+project-10.zip & Project 10: Navigating the black box of zeolite synthesis with Bayesian Optimization \\
+project-11.zip & Project 11: BlendDS - An intuitive specification of the design space for blends of components \\
+project-12.zip & Project 12: Robust GPs for Sustainable Concrete via Bayesian Optimization \\
+project-13.zip & Project 13: Interpretability of Bayesian Optimisation Campaigns \\
+project-14.zip & Project 14: Bayesian optimization of likely negative candidates in imbalanced biological datasets \\
+project-15.zip & Project 15: Adaptive Batch Sizes for Bayesian Optimization of Reaction Yield \\
+project-16.zip & Project 16: BOPE-GPT, Preference Exploration with the curious AI chemist \\
+project-17.zip & Project 17: Comparative Analysis of Acquisition Functions in Bayesian Optimization for Drug Discovery \\
+project-18.zip & Project 18: Investigation of Multi-Objective Bayesian Optimization of QM9 Dataset \\
+\emph{(no zip)} & Project 19: Quantum Bayesian Optimization for Automatic Chemical Design --- code not publicly available \\
+project-20.zip & Project 20: Closed loop optimization of hydrogel formulations using dynamic light scattering \\
+\emph{(no zip)} & Project 21: Benchmarking MolDAIS --- code not publicly available \\
+\emph{(no zip)} & Project 22: Chemical Similarity-Informed Earth Mover's Distance Kernel Bayesian Optimization for Predicting the Properties of Molecules and Molecular Mixtures --- repository no longer available \\
+project-23.zip & Project 23: Reliable Surrogate Models of Noisy Data \\
+project-24.zip & Project 24: ScattBO Benchmark - Bayesian optimisation for materials discovery \\
+project-25.zip & Project 25: Bayesian Optimized De Novo Drug Design for Selective Kinase Targeting \\
+project-26.zip & Project 26: Multiple-Context Bayesian Optimization \\
+project-27.zip & Project 27: How does initial warm-up data influence Bayesian optimization in low-data experimental settings? \\
+project-28.zip & Project 28: The Impact of Dataset Size on Bayesian Optimization, Insights from the QM9 Dataset \\
+\emph{(no zip)} & Project 29: A Bayesian Approach to Predict Solubility Parameters --- code not publicly available \\
+project-30.zip & Project 30: Active learning for voltammetry waveform design \\
+project-31.zip & Project 31: A tutorial on ask/tell mode for Ax \\
+project-32.zip & Project 32: Efficient Protein Mutagenesis using Bayesian Optimization \\
+project-33.zip & Project 33: Bayesian Optimization for Hyperspectral Co-heritability Search \\
+project-34.zip & Project 34: Streamlining Material Discovery - Bayesian Optimization in Thermal Fluid Mixtures \\
+project-35.zip & Project 35: Tutorial for GAUCHE - A Library for Gaussian Processes in Chemistry \\
+\emph{(no zip)} & Project 36: Scalable Nonmyopic Bayesian Optimization in Dynamic Cost Settings --- code not publicly available \\
+project-37.zip & Project 37: The Effects of Post-Modelling Performance Metric Computation on the Efficiency of Bayesian Optimizers \\
+project-38.zip & Project 38: Benchmarking Bayesian Symbolic Regression \\
+project-39.zip & Project 39: Divide and Conquer - Local Gaussian Processes to design Covalent Organic Frameworks for Methane Deliverable Capacity \\
+project-40.zip & Project 40: Optimizing Chemical Reaction Conditions with Multi-Agent Systems Using Large Language Models and Bayesian Optimization \\
+project-41.zip & Project 41: RAMBO I - Retrieval augmented initialization for Bayesian optimization strategy \\
+\emph{(no zip)} & Project 42: MQS BO DoE --- code not publicly available \\
+project-43.zip & Project 43: Bayesian Optimization Awesome List \\
+project-44.zip & Project 44: RBBO - rank-based Bayesian optimization \\
+\emph{(no zip)} & Project 45: Bayesian Optimization for Generality --- code not publicly available \\
+\end{longtable}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 1: Multi-objective Benchmarking of Dragonfly against BoTorch}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-01-matterhorn-studio-dragonfly-benchmark/}\\
+\textbf{GitHub:} \url{https://github.com/A-Ijishakin/Multi-Objective-BO} \emph{included as ZIP}\\
+\textbf{Archived code:} project-01.zip
+
+\textbf{Team leads:} Jakob Zeitler (Matterhorn Studio)\\
+\textbf{Contributors:} Ayodeji Ijishakin (Matterhorn Studio), Andy Anker (Technical University of Denmark (DTU)), Zhenzhu Li (Imperial College London)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 2: Long-run Behaviour of Multi-fidelity Bayesian Optimisation}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-02-matterhorn-studio-mfbo/}\\
+\textbf{GitHub:} \url{https://github.com/jean72human/LRBMFO} \emph{included as ZIP}\\
+\textbf{Archived code:} project-02.zip
+
+\textbf{Team leads:} Jakob Zeitler (Matterhorn Studio)\\
+\textbf{Contributors:} Gbetondji Dovonon (Matterhorn Studio), Mohammed Azzouzi (Imperial College London)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 3: Take Your Time - Improving Optimization Performance Through Greater Investment in ACQF Optimizer Runtime}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-03-sparks-group/}\\
+\textbf{GitHub:} \url{https://github.com/AndrewFalkowski/TakeYourTime} \emph{included as ZIP}\\
+\textbf{Archived code:} project-03.zip
+
+\textbf{Team leads:} Andrew R. Falkowski (University of Utah)\\
+\textbf{Contributors:} Carter Salbego (University of Utah), Ramsey Issa (University of Utah), Taylor Sparks (University of Utah)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 4: SimpleGPT-BO, Simplified GPT-Powered Bayesian Optimization}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-04-simplegpt-bo/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/project-simplegpt-bo} \emph{included as ZIP}\\
+\textbf{Archived code:} project-04.zip
+
+\textbf{Team leads:} Arifin (JSR-ISM Smart Chemistry Lab, JSR Corporation)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 5: Comparing Bayesian Optimization Methods Across Multiple Hyperparameters Against Simulated ``Human'' Decision-making}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-05-klm/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/general-project-KLM} \emph{included as ZIP}\\
+\textbf{Archived code:} project-05.zip
+
+\textbf{Team leads:} Kevin Shen (NobleAI), Lawrence Wang (Erthos), Mark Croxall (University of Toronto)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 6: Multi-Objective Bayesian Optimization for Transparent Electromagnetic Interference Shielding with Thin-Film Structures}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-06-pitt/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/project-pitt} \emph{included as ZIP}\\
+\textbf{Archived code:} project-06.zip
+
+\textbf{Team leads:} Jungtaek Kim (University of Pittsburgh)\\
+\textbf{Contributors:} Mingxuan Li (University of Pittsburgh), Oliver Hinder (University of Pittsburgh), Paul W. Leu (University of Pittsburgh)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 7: BayBE One More Time - Exploring Corrosion Inhibitors for Materials Design}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-07-surface-science-syndicate/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/project-surface-science-syndicate} \emph{included as ZIP}\\
+\textbf{Archived code:} project-07.zip
+
+\textbf{Team leads:} Tim Wurger (Helmholtz-Zentrum Hereon), Can Ozkan (TU Delft)\\
+\textbf{Contributors:} Alexander Wieczorek (Empa / ETH Zurich), Michail Mitsakis (Technical University of Denmark (DTU))
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 8: BO for Drug Discovery - What is the role of molecular representation?}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-08-molecular-representation/}\\
+\textbf{GitHub:} \url{https://github.com/frankwanger/ACBO-Feat} \emph{included as ZIP}\\
+\textbf{Archived code:} project-08.zip
+
+\textbf{Team leads:} Fanjin Wang (University College London)\\
+\textbf{Contributors:} Quinn Gallagher (Princeton University), Ankur Gupta (Lawrence Berkeley National Laboratory), Christina Schenk (IMDEA Materials Institute)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 9: Optimizing The CO2 Uptake of Metal-Organic Frameworks Using Thompson Sampling}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-09-pme-no-hikari/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/real-world-pme-no-hikari} \emph{repository not publicly available at time of archiving}
+
+\textbf{Team leads:} Ray Zhu (University of Chicago)\\
+\textbf{Contributors:} Oliver Tang (University of Chicago), Suraj Sudhakar (University of Chicago), Jaehee Park (University of Chicago), Rija Ansari (National Research Council)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 10: Navigating the black box of zeolite synthesis with Bayesian Optimization}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-10-zeolite-synthesis-bo/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/project-zeolite-synthesis-bayesian-optimisation} \emph{included as ZIP}\\
+\textbf{Archived code:} project-10.zip
+
+\textbf{Team leads:} Dieter Plessers (KU Leuven)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 11: BlendDS - An intuitive specification of the design space for blends of components}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-11-blends/}\\
+\textbf{GitHub:} \url{https://github.com/danieleongari/blends} \emph{included as ZIP}\\
+\textbf{Archived code:} project-11.zip
+
+\textbf{Team leads:} Daniele Ongari (SYENSQO), Alessio Tamburro (SYENSQO)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 12: Robust GPs for Sustainable Concrete via Bayesian Optimization}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-12-matterhorn-studio-robust-gps/}\\
+\textbf{GitHub:} \url{https://github.com/jakobzeitler/sustainable-concrete} \emph{included as ZIP}\\
+\textbf{Archived code:} project-12.zip
+
+\textbf{Team leads:} Jakob Zeitler (Matterhorn Studio)\\
+\textbf{Contributors:} Matias Altamirano (Matterhorn Studio)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 13: Interpretability of Bayesian Optimisation Campaigns}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-13-interpretable-bo/}\\
+\textbf{GitHub:} \url{https://github.com/jakobzeitler/interpretable-BO} \emph{included as ZIP}\\
+\textbf{Archived code:} project-13.zip
+
+\textbf{Team leads:} Dylan Schubert (University College London)\\
+\textbf{Contributors:} Jakob Zeitler (University College London)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 14: Bayesian optimization of likely negative candidates in imbalanced biological datasets}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-14-unlikelihoods/}\\
+\textbf{GitHub:} \url{https://github.com/mehradans92/BO-PU} \emph{included as ZIP}\\
+\textbf{Archived code:} project-14.zip
+
+\textbf{Team leads:} Mayk Caldas Ramos (University of Rochester), Mehrad Ansari (Acceleration Consortium), Shane Michtavy (University of Rochester)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 15: Adaptive Batch Sizes for Bayesian Optimization of Reaction Yield}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-15-best-batchers/}\\
+\textbf{GitHub:} \url{https://github.com/janweinreich/best_batchers} \emph{included as ZIP}\\
+\textbf{Archived code:} project-15.zip
+
+\textbf{Team leads:} Ruben Laplaza (EPFL), Jan Weinreich (EPFL)\\
+\textbf{Contributors:} Ksenia Briling (EPFL), Yannick Calvino Alonso (EPFL), Alexandre Schoepfer (EPFL), Leon Schlosser (University of Munster), Florian Boser (University of Munster)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 16: BOPE-GPT, Preference Exploration with the curious AI chemist}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-16-bope-gpt/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/BOPE-GPT} \emph{included as ZIP}\\
+\textbf{Archived code:} project-16.zip
+
+\textbf{Team leads:} Ricardo Valencia Albornoz (University of Edinburgh), Yuxin Shen (University of Edinburgh)\\
+\textbf{Contributors:} Sabah Gaznaghi (University of Queensland), Clara Tamura (University of Washington), Ratish Panda (Birla Institute of Technology), Zartashia Afzal (IcodeGuru), Raul Astudillo (Caltech)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 17: Comparative Analysis of Acquisition Functions in Bayesian Optimization for Drug Discovery}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-17-comparative-analysis-of-acquisition-functions/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/project_acquisition_functions} \emph{included as ZIP}\\
+\textbf{Archived code:} project-17.zip
+
+\textbf{Team leads:} Suneel Kumar BVS (Molecular Forecaster)\\
+\textbf{Contributors:} Jan Christopher Spies (University of Muenster), Jakub Lala (Imperial College London), Yunheng Zou (University of Waterloo), Luis Walter (Heidelberg University), Curtis Chong (University of Waterloo)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 18: Investigation of Multi-Objective Bayesian Optimization of QM9 Dataset}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-18-botorch-qm9-benchmark/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/project-mobo-qm9} \emph{included as ZIP}\\
+\textbf{Archived code:} project-18.zip
+
+\textbf{Team leads:} Osman Mamun (Cornell University), Aditya Sundar (Argonne National Laboratory), Akhil S. Nair (Fritz-Haber Institute)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 19: Quantum Bayesian Optimization for Automatic Chemical Design}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-19-bacqons/}\\
+\textbf{GitHub:} not available
+
+\textbf{Team leads:} Sabarikirishwaran Ponnambalam (Qubrid)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 20: Closed loop optimization of hydrogel formulations using dynamic light scattering}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-20-optimystics/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/project-optimystics} \emph{included as ZIP}\\
+\textbf{Archived code:} project-20.zip
+
+\textbf{Team leads:} Owen Melville (Acceleration Consortium)\\
+\textbf{Contributors:} Ilya Yakavets (Acceleration Consortium), Jeff Watchorn (Acceleration Consortium), Yimu Zhao (Acceleration Consortium), Nipun Gupta (Acceleration Consortium)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 21: Benchmarking MolDAIS}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-21-the-osu-chemes/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/project-The_OSU_ChemEs} \emph{repository not publicly available at time of archiving}
+
+\textbf{Team leads:} Farshud Sorourifar (The Ohio State University)\\
+\textbf{Contributors:} Akshay Kudva (The Ohio State University), Joel A. Paulson (The Ohio State University), Madhav Reddy Muthyala (The Ohio State University), Ting-Yeh Chen (The Ohio State University)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 22: Chemical Similarity-Informed Earth Mover's Distance Kernel Bayesian Optimization for Predicting the Properties of Molecules and Molecular Mixtures}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-22-chemical-similarity-emd-kernel-bo/}\\
+\textbf{GitHub:} repository no longer available
+
+\textbf{Team leads:} Qianxiang Ai (MIT), Christoph Griehl (Max Planck Institute for Dynamics of Complex Technical Systems)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 23: Reliable Surrogate Models of Noisy Data}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-23-noisy-nerds/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/project-noisy-nerds} \emph{included as ZIP}\\
+\textbf{Archived code:} project-23.zip
+
+\textbf{Team leads:} Darby Brown (EMD Electronics), Vijay Narasimhan (EMD Electronics)\\
+\textbf{Contributors:} Brenden Pelkie (University of Washington), Karim Ben Hicham (RWTH Aachen), Utkarsh Pratiush (University of Tennessee), Joseph Manning (University of Manchester)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 24: ScattBO Benchmark - Bayesian optimisation for materials discovery}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-24-scattbo/}\\
+\textbf{GitHub:} \url{https://github.com/AndySAnker/ScattBO} \emph{included as ZIP}\\
+\textbf{Archived code:} project-24.zip
+
+\textbf{Team leads:} Andy S. Anker (Technical University of Denmark \& University of Oxford)\\
+\textbf{Contributors:} Samuel Ampofo Appiah (Ghana National Gas Company), Giuseppe Fisicaro (CNR Institute for Microelectronics and Microsystems)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 25: Bayesian Optimized De Novo Drug Design for Selective Kinase Targeting}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-25-mcgill-denovo/}\\
+\textbf{GitHub:} \url{https://github.com/alxfgh/BO-De-Novo-Drug-Design-Docking} \emph{included as ZIP}\\
+\textbf{Archived code:} project-25.zip
+
+\textbf{Team leads:} Alexander Al-Feghali (McGill University)\\
+\textbf{Contributors:} Sylvester Zhang (McGill University), Tao Liu (McGill University), Erfan Toloue (McGill University)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 26: Multiple-Context Bayesian Optimization}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-26-baybes/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/project-26-multiple-context-bo} \emph{included as ZIP}\\
+\textbf{Archived code:} project-26.zip
+
+\textbf{Team leads:} Joscha Hoche (Merck KGaA), Viola Muning Li (Merck KGaA), Marcel Mueller (Merck KGaA and University of Bonn), Rim Rihana (Merck KGaA), Tobias Ploetz (Merck KGaA)\\
+\textbf{Contributors:} Martin Fitzner (Merck KGaA), Alexander Hopp (Merck KGaA)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 27: How does initial warm-up data influence Bayesian optimization in low-data experimental settings?}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-27-bayes-warmup/}\\
+\textbf{GitHub:} \url{https://github.com/eltonpan/bayes-warmup} \emph{included as ZIP}\\
+\textbf{Archived code:} project-27.zip
+
+\textbf{Team leads:} Elton Pan (MIT), Pengfei Cai (MIT), Jurgis Ruza (MIT)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 28: The Impact of Dataset Size on Bayesian Optimization, Insights from the QM9 Dataset}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-28-chihuahuas/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/Chihuahuas} \emph{included as ZIP}\\
+\textbf{Archived code:} project-28.zip
+
+\textbf{Team leads:} Jose Manuel Napoles Duarte (Autonomous University of Chihuahua)\\
+\textbf{Contributors:} Erick Lopez Saldivar (Autonomous University of Chihuahua), Anthony Onwuli (Imperial College London)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 29: A Bayesian Approach to Predict Solubility Parameters}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-29-solubility/}\\
+\textbf{GitHub:} not available
+
+\textbf{Team leads:} Johannes Poms (RCPE)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 30: Active learning for voltammetry waveform design}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-30-sero-opt/}\\
+\textbf{GitHub:} \url{https://github.com/csmova/AC_BO_Hackathon2024} \emph{included as ZIP}\\
+\textbf{Archived code:} project-30.zip
+
+\textbf{Team leads:} Cameron Movassaghi (University of California, Los Angeles)\\
+\textbf{Contributors:} Yuyang Han (University of California, Los Angeles)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 31: A tutorial on ask/tell mode for Ax}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-31-ask-tell-tutorial/}\\
+\textbf{GitHub:} \url{https://github.com/csmova/AC_BO_Hackathon2024} \emph{included as ZIP}\\
+\textbf{Archived code:} project-31.zip
+
+\textbf{Team leads:} Cameron Movassaghi (University of California, Los Angeles)\\
+\textbf{Contributors:} Yuyang Han (University of California, Los Angeles)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 32: Efficient Protein Mutagenesis using Bayesian Optimization}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-32-aichemmcgill/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/project-AiChemMcGill} \emph{included as ZIP}\\
+\textbf{Archived code:} project-32.zip
+
+\textbf{Team leads:} Benjamin Weiser (McGill University), Jerome Genzling (McGill University), Nicolas Gastellu (McGill University), Sylvester Zhang (McGill University)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 33: Bayesian Optimization for Hyperspectral Co-heritability Search}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-33-coheritability-search/}\\
+\textbf{GitHub:} \url{https://github.com/stair-lab/bo4ag} \emph{included as ZIP}\\
+\textbf{Archived code:} project-33.zip
+
+\textbf{Team leads:} Ruhana Azam (University of Illinois Urbana-Champaign), Sang T. Truong (Stanford University)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 34: Streamlining Material Discovery - Bayesian Optimization in Thermal Fluid Mixtures}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-34-boms-probs/}\\
+\textbf{GitHub:} \url{https://github.com/sartaajkhan/BOMS-ProBs} \emph{included as ZIP}\\
+\textbf{Archived code:} project-34.zip
+
+\textbf{Team leads:} Roozbeh Alishahian (University of Toronto), Mahyar Rajabi (University of Toronto), Mehrad Ansari (University of Toronto)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 35: Tutorial for GAUCHE - A Library for Gaussian Processes in Chemistry}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-35-gauche/}\\
+\textbf{GitHub:} \url{https://github.com/leojklarner/gauche} \emph{included as ZIP}\\
+\textbf{Archived code:} project-35.zip
+
+\textbf{Team leads:} Ryan-Rhys Griffiths (FutureHouse), Sang Truong (Stanford University), Mathieu Alain (University College London), Anthony Onwuli (Imperial College London)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 36: Scalable Nonmyopic Bayesian Optimization in Dynamic Cost Settings}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-36-nonmyopic/}\\
+\textbf{GitHub:} \url{https://github.com/sangttruong/nonmyopia} \emph{repository not publicly available at time of archiving}
+
+\textbf{Team leads:} Sang T. Truong (Stanford University), Duc Q. Nguyen (Stanford University)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 37: The Effects of Post-Modelling Performance Metric Computation on the Efficiency of Bayesian Optimizers}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-37-practicaloptimizers/}\\
+\textbf{GitHub:} \url{https://github.com/TSAndrews/EmbeddedKnowledgeBO} \emph{included as ZIP}\\
+\textbf{Archived code:} project-37.zip
+
+\textbf{Team leads:} Thomas Andrews (The University of Melbourne / CSIRO)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 38: Benchmarking Bayesian Symbolic Regression}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-38-benchmark-bayes-symreg/}\\
+\textbf{GitHub:} \url{https://github.com/spgarcica/symbolic_test} \emph{included as ZIP}\\
+\textbf{Archived code:} project-38.zip
+
+\textbf{Team leads:} Cher-Tian Ser (University of Toronto), Sergio Pablo-Garcia (University of Toronto), Shi Xuan Leong (University of Toronto), Marko Huang (University of Toronto), Andrew Wang (University of Toronto)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 39: Divide and Conquer - Local Gaussian Processes to design Covalent Organic Frameworks for Methane Deliverable Capacity}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-39-localgps-for-cof/}\\
+\textbf{GitHub:} \url{https://github.com/AC-BO-Hackathon/project-localGPs_for_COF} \emph{included as ZIP}\\
+\textbf{Archived code:} project-39.zip
+
+\textbf{Team leads:} Nikhil Thota (Johns Hopkins University)\\
+\textbf{Contributors:} Maitreyee Sharma Priyadarshini (Johns Hopkins University), Yiran Wang (Johns Hopkins University), Jarett Ren (Johns Hopkins University)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 40: Optimizing Chemical Reaction Conditions with Multi-Agent Systems Using Large Language Models and Bayesian Optimization}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-40-reaction-multi-agents/}\\
+\textbf{GitHub:} \url{https://github.com/bznan/Multi_agents_BO} \emph{included as ZIP}\\
+\textbf{Archived code:} project-40.zip
+
+\textbf{Team leads:} Bozhao Nan (University of Notre Dame), Taicheng Guo (University of Notre Dame)\\
+\textbf{Contributors:} Kehan Guo (University of Notre Dame), Yanqiao Zhu (UCLA)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 41: RAMBO I - Retrieval augmented initialization for Bayesian optimization strategy}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-41-rambo-i/}\\
+\textbf{GitHub:} \url{https://github.com/schwallergroup/rambo-I} \emph{included as ZIP}\\
+\textbf{Archived code:} project-41.zip
+
+\textbf{Team leads:} Bojana Rankovic (EPFL), Andres M. Bran (EPFL), Magdalena Lederbauer (EPFL), Anna Borisova (EPFL), Geemi Wellawatte (EPFL), Philippe Schwaller (EPFL)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 42: MQS BO DoE}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-42-mqs-bodoe/}\\
+\textbf{GitHub:} not available
+
+\textbf{Team leads:} Mark Nicholas Jones (MQS)\\
+\textbf{Contributors:} Alan Mansour (MQS), Nima Jalili (MQS)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 43: Bayesian Optimization Awesome List}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-43-awesome-list/}\\
+\textbf{GitHub:} \url{https://github.com/materials-data-facility/awesome-bayesian-optimization} \emph{included as ZIP}\\
+\textbf{Archived code:} project-43.zip
+
+\textbf{Team leads:} Ben Blaiszik (University of Chicago / Argonne National Laboratory)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 44: RBBO - rank-based Bayesian optimization}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-44-rank-bo/}\\
+\textbf{GitHub:} \url{https://github.com/gkwt/rank-bo} \emph{included as ZIP}\\
+\textbf{Archived code:} project-44.zip
+
+\textbf{Team leads:} Gary Tom (University of Toronto)\\
+\textbf{Contributors:} Samantha Corapi (University of Toronto), Stanley Lo (University of Toronto)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Project 45: Bayesian Optimization for Generality}
+
+\textbf{Project page:} \url{https://ac-bo-hackathon.github.io/projects/project-45-general-optimizers/}\\
+\textbf{GitHub:} \url{https://github.com/felix-s-k/general-optimizers} \emph{repository not publicly available at time of archiving}
+
+\textbf{Team leads:} Felix Strieth-Kalthoff (University of Toronto), Mohammad Haddadnia (Harvard University), Ella Rajaonson (University of Toronto), Stefan Schmid (ETH Zurich), Sean Park (University of Toronto), Yeonghun Kang (KAIST)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
