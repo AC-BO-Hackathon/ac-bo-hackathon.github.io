@@ -4,14 +4,11 @@ title: Chemical Similarity-Informed Earth Mover’s Distance Kernel Bayesian Opt
 topic: real-world
 
 team_leads:
-  - Jiale Shi (Massachusetts Institute of Technology) @shijiale0609
-  - Dandan Tang (University of Virginia) @DandanTang0
   - Qianxiang Ai (Massachusetts Institute of Technology) @qai222
   - Christoph Griehl (Max Planck Institute for Dynamics of Complex Technical Systems) @dionyce
     
 #contributors:
 
-github: shijiale0609/BO-EMD-Materials
 youtube_video: I179UR8P054
 
 ---
