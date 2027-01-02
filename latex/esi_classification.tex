@@ -1,0 +1,22 @@
+% ESI Tables S1 to S3 on their own (the tables are in esi_tables.tex).
+% Referee 1 asked for a systematic classification of the 45 project outputs;
+% the counts appear in the main text (Table IV) and the per-project category
+% assignments are ESI Table S1. The complete ESI, with the Zenodo record's
+% summary of all projects ahead of these tables, is latex/esi.tex, built by
+% scripts/make_esi.sh.
+%
+% Compile from latex/: pdflatex esi_classification.tex
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-\do\_}
+\pagestyle{empty}
+
+\begin{document}
+
+\input{esi_tables}
+
+\end{document}

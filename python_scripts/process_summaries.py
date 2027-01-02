@@ -16,10 +16,12 @@ def clean_text(text):
     def protect_citations(match):
         return match.group(0)  # Return citation as-is
     
-    # Split text by citation blocks and process each part
-    parts = re.split(r'(\\cite\{[^}]*\})', text)
+    # Split text by citation blocks and inline math ($...$, e.g. CO$_2$) and
+    # escape underscores only in the plain text between them; escaping inside
+    # math printed formulas as "Al_2O_3".
+    parts = re.split(r'(\\cite\{[^}]*\}|\$[^$]*\$)', text)
     for i in range(len(parts)):
-        if not parts[i].startswith('\\cite{'):
+        if not (parts[i].startswith('\\cite{') or parts[i].startswith('$')):
             # This is regular text, escape underscores
             parts[i] = parts[i].replace("_", "\\_")
     
@@ -98,10 +100,10 @@ def gen_summary(input_dir):
     # Generate sections
     for project_number, project_name, summary, video_url in entries:
         title = f"Project {project_number}: {project_name}"
-        if video_url:
-            section_title = f"\\subsection*{{\\href{{{video_url}}}{{{title}}}}}"
-        else:
-            section_title = f"\\subsection*{{{title}}}"
+        # Project-title headings are intentionally plain text (not hyperlinks):
+        # the video/GitHub/social links are already provided in the projects
+        # table, and hidden hyperlinks are inaccessible on printed copies.
+        section_title = f"\\subsection*{{{title}}}"
 
         section = f"{section_title}\n\n{summary}\n"
         sections.append(section)

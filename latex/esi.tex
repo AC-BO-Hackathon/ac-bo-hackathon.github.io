@@ -1,0 +1,66 @@
+% The complete Electronic Supplementary Information (ESI).
+%   Part 1: the Zenodo record's summary of all 45 projects
+%           (esi_all_projects.tex, made from esi_all_projects.md by
+%           scripts/esi_all_projects.py and pandoc)
+%   Part 2: ESI Tables S1 to S3 (esi_tables.tex)
+% Build with scripts/make_esi.sh, which also regenerates esi_all_projects.tex.
+% PROJECT22_ZIP=1 scripts/make_esi.sh keeps project-22.zip in Part 1.
+% Compile from latex/: pdflatex esi.tex (twice, for the page references).
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\input glyphtounicode
+\pdfgentounicode=1
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{calc}
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage[colorlinks=true, urlcolor=blue!60!black, linkcolor=blue!60!black,
+  pdftitle={Electronic Supplementary Information: Bayesian Optimization Hackathon for Chemistry and Materials},
+  pdfauthor={}, pdfsubject={ESI}, pdfkeywords={}, pdfcreator={}]{hyperref}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 2pt}
+\pagestyle{plain}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Electronic Supplementary Information (ESI)}\\[6pt]
+{\large \emph{Bayesian Optimization Hackathon for Chemistry and Materials}}
+\end{center}
+
+\medskip
+This ESI has two parts.
+
+\textbf{Part 1} (page~\pageref{esi:part1}) reproduces the summary document of the
+AC-BO Hackathon 2024 record on Zenodo, \url{https://doi.org/10.5281/zenodo.25766339}
+(file \path{ac-bo-hackathon-2024-all-projects.md}). For each of the 45 projects it gives
+the project page, the code repository, the archived copy of the code where there is
+one, and the team. ``This deposit'' in Part 1 refers to that record.
+
+\textbf{Part 2} (page~\pageref{esi:part2}) gives ESI Tables S1 to S3, which the main
+text cites: Table S1, the per-project classification behind Table IV; Table S2, the
+status of each project's code repository behind Table V; Table S3, the full URL behind
+every link icon in Table III.
+
+\bigskip
+\phantomsection\label{esi:part1}
+\input{esi_all_projects}
+
+\clearpage
+\phantomsection\label{esi:part2}
+\input{esi_tables}
+
+\end{document}
