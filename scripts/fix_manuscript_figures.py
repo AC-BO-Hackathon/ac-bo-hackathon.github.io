@@ -1,7 +1,8 @@
 """Apply the figure corrections requested by the Digital Discovery data reviewer.
 
-Three fixes are applied, all regenerated from the committed source images so the
-result is reproducible:
+Three fixes are applied.  The world map source is committed.  The two Gather Town
+screenshots are not, because they show participants' names, so steps 2 and 3 run
+only if the organizers' copies are placed in the figure directory:
 
 1. ``world_map.png`` (Fig. 2) -- "the black text which falls above the map can be
    difficult to read".  The two inset histograms are drawn on top of the world
@@ -592,10 +593,12 @@ def main() -> None:
     args = parser.parse_args()
 
     fix_world_map(args.fig_dir / "world_map.png", args.fig_dir / "world_map_readable.png")
-    fix_gathertown(
-        args.fig_dir / "gathertown.png", args.fig_dir / "gathertown_redacted.png"
-    )
-    fix_posters(args.fig_dir / "posters.png", args.fig_dir / "posters_redacted.png")
+    for name, fix in (("gathertown", fix_gathertown), ("posters", fix_posters)):
+        src = args.fig_dir / f"{name}.png"
+        if src.exists():
+            fix(src, args.fig_dir / f"{name}_redacted.png")
+        else:
+            print(f"skipped {name}_redacted.png: {name}.png is not in the repository")
 
 
 if __name__ == "__main__":
